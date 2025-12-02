@@ -1,0 +1,96 @@
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/appsettings.Development.json
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/appsettings.json
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/SistemaWeb Backend
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/SistemaWeb Backend.deps.json
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/SistemaWeb Backend.runtimeconfig.json
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/SistemaWeb Backend.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/SistemaWeb Backend.pdb
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/SistemaWeb Backend.csproj.AssemblyReference.cache
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/SistemaWeb Backend.GeneratedMSBuildEditorConfig.editorconfig
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/SistemaWeb Backend.AssemblyInfoInputs.cache
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/SistemaWeb Backend.AssemblyInfo.cs
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/SistemaWeb Backend.csproj.CoreCompileInputs.cache
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/SistemaWeb Backend.MvcApplicationPartsAssemblyInfo.cs
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/SistemaWeb Backend.MvcApplicationPartsAssemblyInfo.cache
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/staticwebassets.build.json
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/staticwebassets.development.json
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/staticwebassets/msbuild.SistemaWeb Backend.Microsoft.AspNetCore.StaticWebAssets.props
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/staticwebassets/msbuild.build.SistemaWeb Backend.props
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.SistemaWeb Backend.props
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.SistemaWeb Backend.props
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/staticwebassets.pack.json
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/scopedcss/bundle/SistemaWeb Backend.styles.css
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/SistemaWeb Backend.csproj.CopyComplete
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/SistemaWeb Backend.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/refint/SistemaWeb Backend.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/SistemaWeb Backend.pdb
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/SistemaWeb Backend.genruntimeconfig.cache
+/home/luisenramos/Documentos/SistemaWeb Backend/obj/Debug/net8.0/ref/SistemaWeb Backend.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/MySqlConnector.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/Pomelo.EntityFrameworkCore.MySql.dll
+/home/luisenramos/Documentos/SistemaWeb Backend/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/appsettings.Development.json
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/appsettings.json
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/SistemaWeb Backend
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/SistemaWeb Backend.deps.json
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/SistemaWeb Backend.runtimeconfig.json
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/SistemaWeb Backend.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/SistemaWeb Backend.pdb
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/MySqlConnector.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Pomelo.EntityFrameworkCore.MySql.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/luisenramos/Documentos/SistemaWebBackend/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.csproj.AssemblyReference.cache
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.GeneratedMSBuildEditorConfig.editorconfig
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.AssemblyInfoInputs.cache
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.AssemblyInfo.cs
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.csproj.CoreCompileInputs.cache
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.MvcApplicationPartsAssemblyInfo.cs
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.MvcApplicationPartsAssemblyInfo.cache
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/staticwebassets.build.json
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/staticwebassets.development.json
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/staticwebassets/msbuild.SistemaWeb Backend.Microsoft.AspNetCore.StaticWebAssets.props
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/staticwebassets/msbuild.build.SistemaWeb Backend.props
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.SistemaWeb Backend.props
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.SistemaWeb Backend.props
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/staticwebassets.pack.json
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/scopedcss/bundle/SistemaWeb Backend.styles.css
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.csproj.CopyComplete
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.dll
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/refint/SistemaWeb Backend.dll
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.pdb
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.genruntimeconfig.cache
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/ref/SistemaWeb Backend.dll
