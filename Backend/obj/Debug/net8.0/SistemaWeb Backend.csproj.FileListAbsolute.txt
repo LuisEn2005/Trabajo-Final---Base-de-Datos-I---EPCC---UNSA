@@ -94,3 +94,4 @@
 /home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.pdb
 /home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.genruntimeconfig.cache
 /home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/ref/SistemaWeb Backend.dll
+/home/luisenramos/Documentos/SistemaWebBackend/obj/Debug/net8.0/SistemaWeb Backend.sourcelink.json
