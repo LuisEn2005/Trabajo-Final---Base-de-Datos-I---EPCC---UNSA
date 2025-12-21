@@ -1,0 +1,142 @@
+:root{
+    --background-color: #FFDAB9;
+    --text-title-color: white;
+    --text-color : grey;
+    --icon-color: grey;
+    --icon-menu-color: white;
+    --menu-color:white;
+    --text-selected-color:white;
+    --background-selected: blue;
+    --background-hover:#D2691E;
+    --border-color: #D2691E;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    margin: 0; 
+    padding: 0;
+}
+header{
+    border:2xp solid #FFDAB9 ;
+    z-index: 200;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid var(--border-color);
+    position: fixed;
+    background-color: var(--background-color);
+    top: 0;
+    left: 0;
+}
+.left{
+    width: 100px;
+    height: 20px;
+    display: flex;             /* hace que los hijos estén en línea */
+    align-items: center;       /* centra verticalmente */
+    gap: 3rem;                 /* espacio entre logo/texto y menú */
+}
+.menu_container{
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    background-color: #D2691E;
+    justify-content: center; 
+}
+.menu{
+    background-color: #D2691E;
+    width: 1.5rem;
+    height: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center; 
+}
+.menu div{
+    width: 50%;
+    height: 0.15rem;
+    background-color: var(--menu-color);
+     
+}
+
+.right{
+    border:2xp solid #FFDAB9 ;
+    width: 100px;
+    height: 20px;
+}
+.right img{
+    width: 1.7rem;
+    margin: 0.5rem;
+}
+.sidebar{
+    border:0.5px solid #D2691E;
+
+    background-color: #D2691E;
+
+    color: gray;
+    margin-top: 4rem;
+    width: 4rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    padding: 1.1rem 0;
+    border-right: 1px solid orange ;
+    overflow-y: auto;
+}
+.sidebar.menu-toggle{
+    width: 18.75rem;
+}
+.sidebar a{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap:2rem;
+    padding: 2rem;
+    white-space: nowrap;
+    overflow: hidden;
+}
+.brand h3 {
+    margin-left: 5rem;
+    font-size: 1.5rem;
+    width: 3rem;
+    font-weight: bold;
+    color: white;
+    transition: opacity 0.3s; /* opcional, animación suave */
+    white-space: nowrap;
+}
+
+.sidebar a span{
+    display: none; /* oculta texto cuando sidebar cerrado */
+}
+
+.sidebar.menu-toggle a span{
+    display: inline; /* muestra texto cuando abierto */
+}
+.sidebar img{
+    width: 1.6rem;
+}
+.ventas .arrow {
+    margin-left: auto;       /* flecha a la derecha */
+    transition: transform 0.3s;
+    align-items: right;
+    justify-content: right; 
+}
+.ventas.open .arrow {
+    transform: rotate(90deg); /* gira la flecha al abrir */
+}
+.analytics .arrow {
+    margin-left: auto;       /* flecha a la derecha */
+    transition: transform 0.3s;
+    align-items: right;
+    justify-content: right; 
+}
+.analytics.open .arrow {
+    transform: rotate(90deg); /* gira la flecha al abrir */
+}
