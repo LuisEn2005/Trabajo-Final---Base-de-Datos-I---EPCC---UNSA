@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SYS-Marlene</title>
     <link rel="stylesheet" href="pagina_de_inicio.css">
 </head>
+
 <body>
     <header>
         <div class="left">
             <div class="brand">
-                    <h3>SYS-Marlene</h3>
+                <h3>SYS-Marlene</h3>
             </div>
             <div class="menu_container">
                 <div class="menu" id="menu">
@@ -20,7 +22,7 @@
                 </div>
             </div>
 
-        </div>   
+        </div>
     </header>
     <div class="sidebar" id="sidebar">
         <nav>
@@ -70,16 +72,91 @@
                     </a>
                 </li>
                 <li>
-                    <a href="#">
+                    <a href="#" id="analyticsBtn">
                         <img src="imagenes/data-area-svgrepo-com.svg" alt="">
                         <span>Analytics</span>
-                        <span class="arrow">&#9654;</span> <!-- flecha derecha -->
+                        <span class="arrow">&#9654;</span>
                     </a>
                 </li>
             </ul>
         </nav>
 
     </div>
+    <main class="main-content" id="analyticsContent">
+
+        <h2>Tablero <span>Panel de Control</span></h2>
+
+        <!-- TARJETAS -->
+        <section class="cards">
+            <div class="card ventas">
+                <p>0</p>
+                <span>Ventas</span>
+                <img src="imagenes/money-bill-alt-svgrepo-com.svg" alt="">
+                <small>Más info</small>
+            </div>
+
+            <div class="card clientes">
+                <p>0</p>
+                <span>Clientes</span>
+                <img src="imagenes/admin-1-svgrepo-com.svg" alt="">
+                <small>Más info</small>
+            </div>
+
+            <div class="card productos">
+                <p>0</p>
+                <span>Productos</span>
+                <img src="imagenes/shopping-cart-01-svgrepo-com.svg" alt="">
+                <small>Más info</small>
+            </div>
+
+            <div class="card insumos">
+                <p>0</p>
+                <span>Insumos</span>
+                <img src="imagenes/document-case-folder-svgrepo-com.svg" alt="">
+                <small>Más info</small>
+            </div>
+
+            <div class="card categorias">
+                <p>0</p>
+                <span>Categorías</span>
+                <img src="imagenes/check-list-clipboard-list-svgrepo-com.svg" alt="">
+                <small>Más info</small>
+            </div>
+
+            <div class="card usuarios">
+                <p>0</p>
+                <span>Usuarios</span>
+                <img src="imagenes/admin-1-svgrepo-com.svg" alt="">
+                <small>Más info</small>
+            </div>
+        </section>
+
+        <!-- GRAFICO PLACEHOLDER -->
+        <section class="panel">
+            <h3>Gráfico de Ventas</h3>
+            <div class="grafico-placeholder">
+                <span>Gráfico no disponible</span>
+            </div>
+        </section>
+
+        <!-- SECCIÓN INFERIOR -->
+        <section class="bottom">
+            <div class="box">
+                <h3>Modelos más vendidos</h3>
+                <div class="circle-placeholder">
+                    <span>Sin datos</span>
+                </div>
+            </div>
+
+            <div class="box">
+                <h3>Productos agregados recientemente</h3>
+                <p class="empty-text">No hay registros</p>
+            </div>
+        </section>
+
+    </main>
+
     <script src="pagina_de_inicio.js"></script>
-</body>    
+</body>
+
 </html>

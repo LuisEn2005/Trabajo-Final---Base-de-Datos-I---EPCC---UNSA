@@ -140,3 +140,116 @@ header{
 .analytics.open .arrow {
     transform: rotate(90deg); /* gira la flecha al abrir */
 }
+/* CONTENIDO PRINCIPAL */
+.main-content {
+    margin-left: 220px;
+    padding: 20px;
+    display: none;
+}
+
+/* TITULO */
+.main-content h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.main-content h2 span {
+    font-size: 13px;
+    color: #777;
+}
+
+/* TARJETAS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.card {
+    position: relative;
+    padding: 15px;
+    border-radius: 4px;
+    color: white;
+    height: 90px;
+    overflow: hidden;
+}
+
+.card p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.card span {
+    font-size: 14px;
+}
+
+.card small {
+    position: absolute;
+    bottom: 8px;
+    left: 15px;
+    font-size: 11px;
+    opacity: 0.9;
+}
+
+/* ICONOS */
+.card img {
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    width: 35px;
+    opacity: 0.7;
+}
+
+/* COLORES */
+.ventas { background: #e57373; }
+.clientes { background: #fbc02d; }
+.productos { background: #fdd835; color:#333; }
+.insumos { background: #ffcc80; color:#333; }
+.categorias { background: #fb8c00; }
+.usuarios { background: #e53935; }
+
+/* PANEL GRAFICO */
+.panel {
+    background: #efc2a1;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.panel h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.grafico-placeholder {
+    height: 160px;
+    background: rgba(255,255,255,0.5);
+    border-radius: 3px;
+}
+
+/* SECCION INFERIOR */
+.bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.box {
+    background: white;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.circle-placeholder {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 10px solid #ddd;
+    margin: 20px auto;
+}
+
+.empty-text {
+    color: #777;
+    font-size: 14px;
+}

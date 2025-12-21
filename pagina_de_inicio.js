@@ -12,3 +12,12 @@ menu.addEventListener('click', () => {
         brandText.style.display = 'none';
     }
 });
+const analyticsBtn = document.getElementById('analyticsBtn');
+const analyticsContent = document.getElementById('analyticsContent');
+
+analyticsBtn.addEventListener('click', (e) => {
+    e.preventDefault();
+
+    analyticsContent.style.display =
+        analyticsContent.style.display === 'block' ? 'none' : 'block';
+});
