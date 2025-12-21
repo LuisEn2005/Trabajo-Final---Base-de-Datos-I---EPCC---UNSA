@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "60EyEKuXWEnCacOWWfYgTEqO8GGVLIk7XPG0bOnu5LmoxB114imc0/Pkt+Zwi6GVGfjAG3TDiz4kx9c+BStHGA==",
+  "dgSpecHash": "GFNVbZEwnnYPlx+k+dIa6s2P4cKiY0iJQugesO8PaaUWg10W0wW7oCTk+UxvV2z3k/9rFv8n6tU/T8fSa1zXIA==",
   "success": true,
-  "projectFilePath": "/home/luisenramos/Documentos/SistemaWebBackend/SistemaWeb Backend.csproj",
+  "projectFilePath": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/SistemaWeb Backend.csproj",
   "expectedPackageFiles": [
     "/home/luisenramos/.nuget/packages/microsoft.aspnetcore.openapi/8.0.21/microsoft.aspnetcore.openapi.8.0.21.nupkg.sha512",
     "/home/luisenramos/.nuget/packages/microsoft.entityframeworkcore/9.0.0/microsoft.entityframeworkcore.9.0.0.nupkg.sha512",

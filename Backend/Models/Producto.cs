@@ -1,6 +1,9 @@
 using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+
 namespace SistemaWeb_Backend.Models;
 
+[Table("Producto")]
 public class Producto
 {
     [Key]

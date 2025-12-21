@@ -23,8 +23,8 @@ CREATE TABLE `Usuario` (
 DROP TABLE IF EXISTS `Cliente`;
 CREATE TABLE `Cliente` (
     `idCliente` INT AUTO_INCREMENT,
-    `nombresCliente` VARCHAR(45),
-    `apellidosCliente` VARCHAR(45),
+    `nombresCliente` VARCHAR(45) NOT NULL,
+    `apellidosCliente` VARCHAR(45) NOT NULL,
     `tipoDoc` VARCHAR(3),
     `numDoc` VARCHAR(20),
     `genero` VARCHAR(1),
@@ -42,8 +42,8 @@ CREATE TABLE `Categoria` (
     `idCategoria` INT AUTO_INCREMENT,
     `nombreCategoria` VARCHAR(45),
     `descripcion` VARCHAR(45),
-    `fechaRegistro` TIMESTAMP,
-    `fechaLog` TIMESTAMP,
+    `fechaRegistro` TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    `fechaLog` TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
     PRIMARY KEY (`idCategoria`)
 ) ENGINE=InnoDB;
 
@@ -55,17 +55,17 @@ CREATE TABLE `Producto` (
     `color` VARCHAR(45),
     `material` VARCHAR(45),
     `taco` VARCHAR(2),
-    `stock` INT,
-    `ventas` INT,
+    `stock` INT DEFAULT 0,
+    `ventas` INT DEFAULT 0,
     `imagen` VARCHAR(45),
     `descripcion` VARCHAR(45),
-    `fechaLog` TIMESTAMP,
-    `idUsuario` INT,
+    `fechaLog` TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    `idUsuario` INT NOT NULL,
     `precioCompra` FLOAT,
     `precioVenta` FLOAT,
     `ubicacion` VARCHAR(45),
-    `fechaRegistro` TIMESTAMP,
-    `idCategoria` INT,
+    `fechaRegistro` TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    `idCategoria` INT NOT NULL,
     PRIMARY KEY (`idProducto`)
 ) ENGINE=InnoDB;
 
@@ -73,9 +73,9 @@ DROP TABLE IF EXISTS `Venta`;
 CREATE TABLE `Venta` (
     `idVenta` INT AUTO_INCREMENT,
     `codigo` INT,
-    `fecha` TIMESTAMP,
-    `idCliente` INT,
-    `idUsuario` INT,
+    `fecha` TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    `idCliente` INT NOT NULL,
+    `idUsuario` INT NOT NULL,
     `impuesto` FLOAT,
     `metodoPago` VARCHAR(45),
     `descuento` FLOAT,
@@ -93,9 +93,9 @@ CREATE TABLE `Insumo` (
     `precio` INT,
     `cantidad` INT,
     `descripcion` VARCHAR(45),
-    `idUsuario` INT,
-    `fechaLog` TIMESTAMP,
-    `fechaRegistro` TIMESTAMP,
+    `idUsuario` INT NOT NULL,
+    `fechaLog` TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    `fechaRegistro` TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     PRIMARY KEY (`idInsumo`)
 ) ENGINE=InnoDB;
 
@@ -113,3 +113,5 @@ ADD FOREIGN KEY (`idUsuario`) REFERENCES `Usuario` (`idUsuario`);
 
 ALTER TABLE `Insumo`
 ADD FOREIGN KEY (`idUsuario`) REFERENCES `Usuario` (`idUsuario`);
+
+SELECT * FROM Categoria;

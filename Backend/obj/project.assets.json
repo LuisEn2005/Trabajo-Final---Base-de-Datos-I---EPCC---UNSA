@@ -1229,11 +1229,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/luisenramos/Documentos/SistemaWebBackend/SistemaWeb Backend.csproj",
+      "projectUniqueName": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/SistemaWeb Backend.csproj",
       "projectName": "SistemaWeb Backend",
-      "projectPath": "/home/luisenramos/Documentos/SistemaWebBackend/SistemaWeb Backend.csproj",
+      "projectPath": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/SistemaWeb Backend.csproj",
       "packagesPath": "/home/luisenramos/.nuget/packages/",
-      "outputPath": "/home/luisenramos/Documentos/SistemaWebBackend/obj/",
+      "outputPath": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/luisenramos/.nuget/NuGet/NuGet.Config"
