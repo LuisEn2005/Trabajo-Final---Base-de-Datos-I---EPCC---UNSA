@@ -1,0 +1,236 @@
+/* -------- VARIABLES -------- */
+:root {
+    --principal: #66a0fc;
+    --texto: white;
+}
+
+/* -------- RESET -------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* -------- BODY -------- */
+body {
+    background-color: white; /* cuerpo blanco */
+    font-family: Arial, sans-serif;
+}
+
+/* -------- HEADER -------- */
+header {
+    background-color: var(--principal);
+    width: 50%; 
+    margin: 3rem auto;  
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: left; /* Agregar producto a la derecha */
+}
+
+header h2 {
+    color: white;
+    font-size: 1rem;
+}
+
+/* -------- CONTENEDOR PRINCIPAL -------- */
+.body-main {
+    width: 50%;              /* solo ocupa 50% */
+    margin: 3rem auto;       /* centra → 25% izq / 25% der */
+}
+/* -------- LISTA -------- */
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+/* -------- ITEMS -------- */
+ul li {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+
+    border: 1px solid #dcdcdc;   /* ← CONTORNO */
+    border-radius: 4px;          /* ← ESQUINAS */
+    padding: 0.6rem 0.8rem;      /* ← ALTURA DE CAJA */
+    background-color: white;
+}
+
+/* -------- ICONOS -------- */
+ul li img {
+    width: 1.4rem;
+}
+
+/* -------- TEXTO -------- */
+ul li span {
+    font-size: 1rem;
+    color: #333;
+}
+
+/* -------- INPUTS -------- */
+ul li input {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #333;
+    padding: 0.3rem;
+    width: 100%;
+    color: #333;
+}
+
+ul li input::placeholder {
+    color: #666;
+}
+ul li select {
+    flex: 1; /* ocupa el espacio restante dentro del li */
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #333; /* misma línea inferior que los inputs */
+    padding: 0.3rem;
+    font-size: 1rem;
+    color: #333;
+    
+    /* Quitar apariencia por defecto y poner flecha personalizada */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    
+    /* Flechita a la derecha */
+    background: url('data:image/svg+xml;utf8,<svg fill="%23333" height="12" viewBox="0 0 24 24" width="12" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>') no-repeat right center;
+    background-size: 12px 12px;
+    padding-right: 1.5rem; /* espacio para que la flecha no tape el texto */
+    cursor: pointer;
+}
+
+/* Opcional: cambiar color de placeholder si quieres */
+ul li select option {
+    color: #333;
+}   
+.porcentaje-control {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; /* mueve todo a la derecha */
+    gap: 0.5rem; /* espacio entre los elementos */
+    width: 100%;
+}
+.arrow {
+    margin-left: auto;       /* lo empuja a la derecha */
+    display: inline-block;   /* necesario para que funcione */
+    width: 0;
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid #333; /* color de la flecha */
+}
+
+.arrow_select {
+    display: flex;
+    gap: 2rem;
+}
+
+.arrow_select li {
+    flex: 1;
+}
+
+.input-porcentaje {
+    width: 70px;
+    padding: 0.3rem;
+}
+.upload-photo-section {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.upload-photo-section label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.file-input-wrapper {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.browse-button {
+    background-color: #e0e0e0;
+    border: 1px solid #ccc;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.browse-button:hover {
+    background-color: #d0d0d0;
+}
+
+#file-name {
+    font-size: 0.9em;
+    color: #777;
+}
+
+.file-info {
+    font-size: 0.8em;
+    color: #999;
+    margin-top: 5px;
+}
+
+.photo-preview {
+    width: 80px;
+    height: 80px;
+    background-color: #e9e9e9;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5em;
+    color: #b0b0b0;
+    margin-top: 10px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+.photo-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* ====================== */
+/* Botones guardar / salir */
+/* ====================== */
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.btn-cancel {
+    background-color: #ccc;
+    color: #333;
+}
+
+.btn-cancel:hover {
+    background-color: #bbb;
+}
+
+.btn-save {
+    background-color: #66a0fc;
+    color: white;
+}
+
+.btn-save:hover {
+    background-color: #e06a6a;
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agregar inventario</title>
+    <link rel="stylesheet" href="agregar_inventario.css">
+</head>
+
+<body>
+    <header>
+        <div class="titulo">
+            <h2>Agregar producto</h2>
+        </div>
+    </header>
+    <div class="body-main">
+        <ul>
+            <li>
+                <a href="#"></a>
+                <img src="imagenes/menu-grid-svgrepo-com.svg" alt="">
+                <span>Selecionar categoria</span>
+                <span class="arrow"></span>
+            </li>
+            <li>
+                <a href="#"></a>
+                <img src="imagenes/user-svgrepo-com.svg" alt="">
+                <span></span>
+            </li>
+            <li>
+                <a href="#"></a>
+                <img src="imagenes/code-svgrepo-com.svg" alt="">
+                <input type="text" id="codigo" name="codigo" placeholder="Ingresar codigo">
+            </li>
+            <li>
+                <a href="#"></a>
+                <img src="imagenes/like-1385-svgrepo-com.svg" alt="">
+                <span>Ingresar talla</span>
+                <span class="arrow"></span>
+            </li>
+            <li>
+                <a href="#"></a>
+                <img src="imagenes/brush-svgrepo-com.svg" alt="">
+                <span>Ingresar color</span>
+                <span class="arrow"></span>
+            </li>
+            <li>
+                <a href="#"></a>
+                <img src="imagenes/cubes-svgrepo-com.svg" alt="">
+                <span>Ingresar material</span>
+                <span class="arrow"></span>
+            </li>
+            <li>
+                <a href="#"></a>
+                <img src="imagenes/plus-circle-svgrepo-com.svg" alt="">
+                <input type="text" id="taco" name="taco" placeholder="Ingresar taco">
+            </li>
+            <li>
+                <a href="#"></a>
+                <img src="imagenes/send-mail-email-message-letter-envelope-svgrepo-com (1).svg" alt="">
+                <input type="text" id="ubicacion" name="ubicacion" placeholder="Ingresar ubicacion">
+            </li>
+            <li>
+                <a href="#"></a>
+                <img src="imagenes/speech-bubble-3-svgrepo-com.svg" alt="">
+                <input type="text" id="descripcion" name="descripcion" placeholder="Ingresar descripcion">
+            </li>
+            <li>
+                <a href="#"></a>
+                <img src="imagenes/check-svgrepo-com.svg" alt="">
+                <input type="text" id="stock" name="stock" placeholder="Stock">
+            </li>
+            <div class="arrow_select">
+                <li>
+                    <a href="#"></a>
+                    <img src="imagenes/arrow-up-2-svgrepo-com.svg" alt="">
+                    <input type="text" id="precio_de_comprar" name="precio_de_comprar" placeholder="Precio de compra">
+                </li>
+                <li>
+                    <a href="#"></a>
+                    <img src="imagenes/arrow-down-2-svgrepo-com.svg" alt="">
+                    <input type="text" id="precio_de_venta" name="precio_de_venta" placeholder="Precio de venta">
+                </li>
+            </div>
+        </ul>
+        <li class="porcentaje-control">
+            <input type="checkbox" id="porcentaje">
+            <label for="porcentaje">Utilizar porcentaje</label>
+            <input type="number" class="input-porcentaje" min="0" max="100" value="0">
+            <span>%</span>
+        </li>
+        <div class="upload-photo-section">
+            <label for="foto">SUBIR FOTO</label>
+            <div class="file-input-wrapper">
+                <input type="file" id="foto" name="foto" accept="image/*" style="display: none;">
+                <button type="button" class="browse-button"
+                    onclick="document.getElementById('foto').click()">Browse...</button>
+                <span id="file-name">No file selected.</span>
+            </div>
+            <p class="file-info">Peso máximo de la foto 2MB</p>
+            <div class="photo-preview" id="photo-preview">
+                <i class="fas fa-user-circle"></i>
+            </div>
+        </div>
+
+        <div class="form-actions">
+            <button type="button" class="btn btn-cancel" onclick="popup.style.display='none'">Salir</button>
+            <button type="submit" class="btn btn-save">Guardar cambio</button>
+        </div>
+    </div>
+</body>
+
+</html>

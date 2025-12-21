@@ -1,0 +1,112 @@
+/* -------- VARIABLES -------- */
+:root {
+    --principal: #66a0fc;
+    --texto: white;
+}
+
+/* -------- RESET -------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* -------- BODY -------- */
+body {
+    background-color: white; /* cuerpo blanco */
+    font-family: Arial, sans-serif;
+}
+
+/* -------- HEADER -------- */
+header {
+    background-color: var(--principal);
+    width: 50%; 
+    margin: 3rem auto;  
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: left; /* Agregar producto a la derecha */
+}
+
+header h2 {
+    color: white;
+    font-size: 1rem;
+}
+
+/* -------- CONTENEDOR PRINCIPAL -------- */
+.body-main {
+    width: 50%;              /* solo ocupa 50% */
+    margin: 3rem auto;       /* centra → 25% izq / 25% der */
+}
+
+/* -------- LISTA -------- */
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+/* -------- ITEMS -------- */
+ul li {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+
+    border: 1px solid #dcdcdc;   /* ← CONTORNO */
+    border-radius: 4px;          /* ← ESQUINAS */
+    padding: 0.6rem 0.8rem;      /* ← ALTURA DE CAJA */
+    background-color: white;
+}
+
+/* -------- ICONOS -------- */
+ul li img {
+    width: 1.4rem;
+}
+
+/* -------- TEXTO -------- */
+ul li input {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #333;
+    padding: 0.3rem;
+    width: 100%;
+    color: #333;
+}
+
+ul li input::placeholder {
+    color: #666;
+}
+.form-actions {
+    display: flex;
+    justify-content: space-between; /* uno a la izquierda, otro a la derecha */
+    width: 100%;                   /* ocupa todo el ancho del contenedor */
+    max-width: 50%;                /* asegura que no se salga del cuerpo */
+    margin: 20px auto 0 auto;      /* centrado horizontalmente */
+    padding: 0 0.5rem;             /* opcional: agrega un poco de sangría interna */
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.btn-cancel {
+    background-color: #ccc;
+    color: #333;
+}
+
+.btn-cancel:hover {
+    background-color: #bbb;
+}
+
+.btn-save {
+    background-color: #66a0fc;
+    color: white;
+}
+
+.btn-save:hover {
+    background-color: #e06a6a;
+}
