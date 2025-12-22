@@ -48,7 +48,26 @@ namespace SistemaWeb_Backend.Controllers
                 usuario
             );
         }
+        
+        [HttpPost("login")]
+        public async Task<IActionResult> Login([FromBody] LoginRequest request)
+        {
+            var usuario = await _context.Usuarios
+                .Where(u => u.userName == request.UserName && u.password == request.Password && u.status == "ACT")
+                .Select(u => new
+                {
+                    u.idUsuario,
+                    u.userName,
+                    u.perfil
+                })
+                .FirstOrDefaultAsync();
 
+            if (usuario == null)
+                return Unauthorized(new { message = "Credenciales incorrectas" });
+
+            return Ok(usuario);
+        }
+        
         // PUT: api/Usuario/5
         [HttpPut("{id}")]
         public async Task<IActionResult> UpdateUsuario(int id, Usuario usuario)

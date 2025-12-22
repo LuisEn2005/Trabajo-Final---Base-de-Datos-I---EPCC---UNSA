@@ -1,0 +1,193 @@
+{
+  "Files": [
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/actualizar_inventario.css",
+      "PackagePath": "staticwebassets/actualizar_inventario.css"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/actualizar_inventario.html",
+      "PackagePath": "staticwebassets/actualizar_inventario.html"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/administrar_usuario.css",
+      "PackagePath": "staticwebassets/administrar_usuario.css"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/administrar_usuario.html",
+      "PackagePath": "staticwebassets/administrar_usuario.html"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/administrar_usuario.js",
+      "PackagePath": "staticwebassets/administrar_usuario.js"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/agregar_insumos.css",
+      "PackagePath": "staticwebassets/agregar_insumos.css"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/agregar_insumos.html",
+      "PackagePath": "staticwebassets/agregar_insumos.html"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/agregar_inventario.css",
+      "PackagePath": "staticwebassets/agregar_inventario.css"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/agregar_inventario.html",
+      "PackagePath": "staticwebassets/agregar_inventario.html"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/agregar_inventario.js",
+      "PackagePath": "staticwebassets/agregar_inventario.js"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/editar_insumo.css",
+      "PackagePath": "staticwebassets/editar_insumo.css"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/editar_insumo.html",
+      "PackagePath": "staticwebassets/editar_insumo.html"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/admin-1-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/admin-1-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/arrow-down-2-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/arrow-down-2-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/arrow-up-2-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/arrow-up-2-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/bars-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/bars-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/brush-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/brush-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/category-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/category-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/check-list-clipboard-list-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/check-list-clipboard-list-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/check-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/check-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/code-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/code-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/cubes-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/cubes-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/data-area-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/data-area-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/document-case-folder-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/document-case-folder-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/home-1-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/home-1-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/like-1385-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/like-1385-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/menu-grid-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/menu-grid-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/money-bill-alt-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/money-bill-alt-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/money-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/money-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/plus-circle-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/plus-circle-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/plus-square-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/plus-square-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/product-hunt-135-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/product-hunt-135-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/send-mail-email-message-letter-envelope-svgrepo-com (1).svg",
+      "PackagePath": "staticwebassets/imagenes/send-mail-email-message-letter-envelope-svgrepo-com (1).svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/shopping-cart-01-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/shopping-cart-01-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/speech-bubble-3-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/speech-bubble-3-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/user-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/user-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/imagenes/users-svgrepo-com.svg",
+      "PackagePath": "staticwebassets/imagenes/users-svgrepo-com.svg"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/pagina_de_acceso.css",
+      "PackagePath": "staticwebassets/pagina_de_acceso.css"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/pagina_de_acceso.js",
+      "PackagePath": "staticwebassets/pagina_de_acceso.js"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/pagina_de_inicio.css",
+      "PackagePath": "staticwebassets/pagina_de_inicio.css"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/pagina_de_inicio.html",
+      "PackagePath": "staticwebassets/pagina_de_inicio.html"
+    },
+    {
+      "Id": "/home/luisenramos/Documentos/SistemaWebBackend/Backend/wwwroot/pagina_de_inicio.js",
+      "PackagePath": "staticwebassets/pagina_de_inicio.js"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.SistemaWeb Backend.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.SistemaWeb Backend.props",
+      "PackagePath": "build\\SistemaWeb Backend.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.SistemaWeb Backend.props",
+      "PackagePath": "buildMultiTargeting\\SistemaWeb Backend.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.SistemaWeb Backend.props",
+      "PackagePath": "buildTransitive\\SistemaWeb Backend.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

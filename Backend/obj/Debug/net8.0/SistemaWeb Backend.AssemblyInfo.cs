@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SistemaWeb Backend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f36d0f04cf34582788c345969c17f982b8971bb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ec3ece40979f8b199d57adf54f7f05394cf1e16b")]
 [assembly: System.Reflection.AssemblyProductAttribute("SistemaWeb Backend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SistemaWeb Backend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

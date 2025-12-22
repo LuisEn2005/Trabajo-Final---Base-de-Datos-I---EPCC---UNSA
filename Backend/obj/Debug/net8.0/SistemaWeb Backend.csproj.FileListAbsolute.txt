@@ -144,3 +144,4 @@
 /home/luisenramos/Documentos/SistemaWebBackend/Backend/obj/Debug/net8.0/SistemaWeb Backend.pdb
 /home/luisenramos/Documentos/SistemaWebBackend/Backend/obj/Debug/net8.0/SistemaWeb Backend.genruntimeconfig.cache
 /home/luisenramos/Documentos/SistemaWebBackend/Backend/obj/Debug/net8.0/ref/SistemaWeb Backend.dll
+/home/luisenramos/Documentos/SistemaWebBackend/Backend/bin/Debug/net8.0/SistemaWeb Backend.staticwebassets.runtime.json

@@ -114,4 +114,4 @@ ADD FOREIGN KEY (`idUsuario`) REFERENCES `Usuario` (`idUsuario`);
 ALTER TABLE `Insumo`
 ADD FOREIGN KEY (`idUsuario`) REFERENCES `Usuario` (`idUsuario`);
 
-SELECT * FROM Categoria;
+SELECT * FROM Usuario;
